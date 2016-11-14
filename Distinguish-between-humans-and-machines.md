@@ -10,6 +10,7 @@ Companys offering bot protection (not really "in-depth information"):
 https://resources.distilnetworks.com/all-blog-posts/building-a-better-mouse-trap-how-we-detect-and-block-bot-traffic
 
 https://www.incapsula.com/blog/banishing-bad-bots.html
+
 Summary: 
 Look at Header Data 
 
