@@ -5,7 +5,6 @@ Seems to be a difficult task. Some information I found:
 Can be done with robot.txt in combination with a list of known bots, (e.g.http://www.robotstxt.org/db.html, http://www.useragentstring.com/pages/useragentstring.php) by comparing the useragent-string in the header with the list.
 
 Problem: User-agent strings can be faked, comparing them to ip adresses can help detect some fakes.
-
 Still not reliable
 
 
