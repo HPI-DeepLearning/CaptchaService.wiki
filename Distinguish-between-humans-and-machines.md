@@ -23,3 +23,8 @@ IP and ASN Verification
 Beheaviour Monitoring: rate of requests, irregular browsing patterns, and abnormal interaction between clients and servers
 
 Client Technology Finger Printing: JavaScript footprint and cookie/protocol support
+
+###Further Ideas:
+Mousemovement-Tracking
+Timedifferences between input
+
