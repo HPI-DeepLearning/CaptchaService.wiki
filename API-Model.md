@@ -29,3 +29,6 @@
   - id of captcha session
 - RESPONSE
   - new captcha data
+
+## Open Questions
+- Endpoint for inserting new, yet unlabeled labeled data?
