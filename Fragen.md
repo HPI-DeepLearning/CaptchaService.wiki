@@ -15,3 +15,7 @@ Vortrag mehr Theorie oder unser Produkt?
 - eher Theorie und Grundlagen
 - kurzer Ausbilck, was wir haben und was wir machen
 
+Zurzeit wird ip als origin einer session abgespeichert, soll diese beim validieren gegengeprüft werden? (könnte bei load balanced applications failen)
+
+
+
