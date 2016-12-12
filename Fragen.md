@@ -21,6 +21,8 @@ Zurzeit wird ip als origin einer session abgespeichert, soll diese beim validier
 
 Woher bekommen wir ungelabelte Texte? 
 
-Welche Captcha-Arten wollen wir noch unterstüzen?
+Welche Captcha-Arten wollen wir noch unterstützen (Grid, 9 Bilder, andere)?
+
+
 
 
