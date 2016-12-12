@@ -23,6 +23,4 @@ Woher bekommen wir ungelabelte Texte?
 
 Welche Captcha-Arten wollen wir noch unterstützen (Grid, 9 Bilder, andere)?
 
-
-
-
+Kommunikation umstellen (Vorschlag beim Vortrag)?
