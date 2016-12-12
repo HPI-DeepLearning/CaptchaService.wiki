@@ -17,5 +17,8 @@ Vortrag mehr Theorie oder unser Produkt?
 
 Zurzeit wird ip als origin einer session abgespeichert, soll diese beim validieren gegengeprüft werden? (könnte bei load balanced applications failen)
 
+**13.12.**
+Woher bekommen wir ungelabelte Texte?
+Welche Captcha-Arten wollen wir noch unterstüzen?
 
 
